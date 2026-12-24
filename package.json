@@ -22,8 +22,8 @@
     "webpack-node-externals": "^2.5.2"
   },
   "dependencies": {
-    "@stellarguard/stellar-uri": "^3.0.0",
-    "axios": "^0.21.1",
+    "@stellarguard/stellar-uri": "^3.0.1",
+    "axios": "^1.23.0",
     "bluebird": "^3.7.2",
     "crypto": "^1.0.1",
     "firebase-admin": "^9.4.2",
@@ -35,7 +35,7 @@
     "qrcode": "^1.4.4",
     "sha.js": "^2.4.11",
     "source-map-support": "^0.5.19",
-    "stellar-sdk": "^7.0.0",
+    "stellar-sdk": "^13.3.0",
     "valid-url": "^1.0.9"
   }
 }
